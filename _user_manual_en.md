@@ -2,9 +2,9 @@
 
 | Item | Value |
 |------|------|
-| Manual version | 1.50 |
-| App version | 1.2.6 |
-| Written | 2026/10/10 |
+| Manual version | 1.54 |
+| App version | 1.2.10 |
+| Written | 2026/11/15 |
 
 ---
 
