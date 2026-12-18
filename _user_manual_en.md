@@ -2,9 +2,9 @@
 
 | Item | Value |
 |------|------|
-| Manual version | 1.54 |
-| App version | 1.2.10 |
-| Written | 2026/11/15 |
+| Manual version | 1.55 |
+| App version | 1.2.11 |
+| Written | 2026/12/18 |
 
 ---
 
@@ -232,8 +232,9 @@ Tap a photo in the local or home gallery for full-screen viewing. Other apps (Fi
 
 | Action | What it does |
 |------|------|
-| Swipe left / right | Previous / next photo |
+| Swipe left / right | Previous / next photo (resets rotation angle when switching photos) |
 | Pinch | Zoom in / out (about 1×–5×) |
+| Two-finger rotate | Rotating with two fingers requires passing an initial threshold (about 15°, to avoid accidental triggers while pinching to zoom). Once past the threshold, the preview follows your fingers live and snaps to the nearest 90° vertical/horizontal orientation on release, adapting to the full screen for clipping-free zooming and panning (preview only; does not modify the file). |
 | Drag | Pan after zooming |
 | Double-tap | Toggle between 1× and 2.5× |
 | Tap the photo | Toggle fullscreen (hide / show toolbars) |
@@ -880,7 +881,7 @@ This is an **Android 11+ system limit**. The app cannot get a tree grant for the
 
 Under **More → About** (or **More → Settings → About**) you can see:
 
-- Version (currently **1.2.5**; trust **About** in the app)
+- Version (currently **1.2.11**; trust **About** in the app)
 - Build date
 - **User guide** (this online manual: https://jasoncschang-stack.github.io/homegallery-privacy/help/)
 - Report a problem
@@ -888,4 +889,4 @@ Under **More → About** (or **More → Settings → About**) you can see:
 
 Settings → **Support** opens the same guide.
 
-This public guide matches App **1.2.5** and manual **1.50**.
+This public guide matches App **1.2.11** and manual **1.55**.
