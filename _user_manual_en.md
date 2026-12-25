@@ -4,7 +4,7 @@
 |------|------|
 | Manual version | 1.55 |
 | App version | 1.2.11 |
-| Written | 2026/12/18 |
+| Written | 2026/12/25 |
 
 ---
 
@@ -234,7 +234,7 @@ Tap a photo in the local or home gallery for full-screen viewing. Other apps (Fi
 |------|------|
 | Swipe left / right | Previous / next photo (resets rotation angle when switching photos) |
 | Pinch | Zoom in / out (about 1×–5×) |
-| Two-finger rotate | Rotating with two fingers requires passing an initial threshold (about 15°, to avoid accidental triggers while pinching to zoom). Once past the threshold, the preview follows your fingers live and snaps to the nearest 90° vertical/horizontal orientation on release, adapting to the full screen for clipping-free zooming and panning (preview only; does not modify the file). |
+| Two-finger rotate | Rotating with two fingers requires passing an initial threshold (about 30°, to avoid accidental triggers while pinching to zoom). Once past the threshold, the preview follows your fingers live and snaps to the nearest 90° vertical/horizontal orientation on release, adapting to the full screen for clipping-free zooming and panning (preview only; does not modify the file). |
 | Drag | Pan after zooming |
 | Double-tap | Toggle between 1× and 2.5× |
 | Tap the photo | Toggle fullscreen (hide / show toolbars) |
