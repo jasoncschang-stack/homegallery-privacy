@@ -2,8 +2,8 @@
 
 | Item | Value |
 |------|------|
-| Manual version | 1.55 |
-| App version | 1.2.11 |
+| Manual version | 1.56 |
+| App version | 1.2.12 |
 | Written | 2026/12/25 |
 
 ---
@@ -881,7 +881,7 @@ This is an **Android 11+ system limit**. The app cannot get a tree grant for the
 
 Under **More → About** (or **More → Settings → About**) you can see:
 
-- Version (currently **1.2.11**; trust **About** in the app)
+- Version (currently **1.2.12**; trust **About** in the app)
 - Build date
 - **User guide** (this online manual: https://jasoncschang-stack.github.io/homegallery-privacy/help/)
 - Report a problem
@@ -889,4 +889,4 @@ Under **More → About** (or **More → Settings → About**) you can see:
 
 Settings → **Support** opens the same guide.
 
-This public guide matches App **1.2.11** and manual **1.55**.
+This public guide matches App **1.2.12** and manual **1.56**.
